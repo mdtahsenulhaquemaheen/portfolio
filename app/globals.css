@@ -1,0 +1,5 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: #EEF1F5; color: #0F1F3D; -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid #8A6212; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
